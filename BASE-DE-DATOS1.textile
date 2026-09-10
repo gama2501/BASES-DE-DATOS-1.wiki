@@ -1,0 +1,4 @@
+## INSTITUCION UNIVERSITARIA PASCUAL BRAVO  ## PROGRAMA: INGENIERIA EN SOFTWARE  
+## CURSO: BASE DE DATOS I  
+## PROPOSITO:  este repositorio es para almacernar cada tarea de base de datos 1 desarrolladas por el equipo a traves del semestre  
+## MIEMBROS DEL EQUIPO:  Lider: Diego Cortes.  Integrante: Carolina Rivera, Camilo Llanos.
